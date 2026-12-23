@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prototipo visual del portal de la Comisión Asesora de Asuntos Académicos de FIUNA.">
+  <title>Portal Académico | FIUNA</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="identity" href="#inicio" aria-label="Inicio del portal FIUNA">
+      <img class="identity-fiuna" src="assets/logo_fiuna.png" alt="Logo conmemorativo FIUNA">
+      <span class="identity-divider" aria-hidden="true"></span>
+      <img class="identity-una" src="assets/logo_una.jpg" alt="Escudo de la Universidad Nacional de Asunción">
+      <span class="identity-copy">
+        <strong>FIUNA</strong>
+        <small>Comisión Asesora<br>de Asuntos Académicos</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#portal">El portal</a>
+      <a href="#integracion">Integración</a>
+      <a href="#funcionamiento">Funcionamiento</a>
+      <a class="nav-cta" href="#portal">Ver demostración</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Prototipo visual · FIUNA</div>
+        <h1>Un espacio claro para<br><em>deliberar y avanzar.</em></h1>
+        <p class="hero-lede">Una vista previa de cómo la Comisión puede organizar expedientes, compartir argumentos y dar seguimiento a sus temas académicos.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#portal">Explorar el portal <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#integracion">Conocer la Comisión</a>
+        </div>
+        <div class="resolution">
+          <span class="resolution-mark" aria-hidden="true">CD</span>
+          <span>Resolución CD N° 1637/2026/016<br><small>San Lorenzo · 12 de noviembre de 2026</small></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-seal">
+          <img src="assets/logo_fiuna.png" alt="">
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✓</span><span>Seguimiento<br><strong>en un mismo lugar</strong></span></div>
+        <div class="floating-note note-bottom"><span class="note-number">13</span><span>integrantes<br><strong>de la Comisión</strong></span></div>
+      </div>
+      <div class="hero-footnote">Diseñado para acompañar el trabajo de la Comisión</div>
+    </section>
+
+    <section class="portal-section" id="portal">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow eyebrow-dark">Vista previa</p>
+          <h2>Así podría verse<br>el portal.</h2>
+        </div>
+        <p>Explora las vistas pública e interna. Los expedientes y comentarios que aparecen aquí son contenido ilustrativo, no actuaciones oficiales.</p>
+      </div>
+
+      <div class="demo-frame">
+        <div class="demo-chrome">
+          <div class="chrome-brand">
+            <span class="chrome-monogram">F</span>
+            <span><strong>Comisión Académica</strong><small>Portal institucional</small></span>
+          </div>
+          <div class="demo-tabs" role="tablist" aria-label="Vistas de demostración">
+            <button class="demo-tab is-active" id="public-tab" type="button" role="tab" aria-selected="true" aria-controls="public-view" data-demo-view="public-view">Vista pública</button>
+            <button class="demo-tab" id="internal-tab" type="button" role="tab" aria-selected="false" aria-controls="internal-view" data-demo-view="internal-view">Panel interno <span>demo</span></button>
+          </div>
+          <span class="demo-mode"><span></span> Muestra estática</span>
+        </div>
+        <div class="demo-warning" id="demo-warning" role="status">Vista de ejemplo: no requiere inicio de sesión y no consulta ni guarda información.</div>
+
+        <section class="demo-view" id="public-view" role="tabpanel" aria-labelledby="public-tab">
+          <div class="demo-dashboard-head">
+            <div>
+              <p class="eyebrow eyebrow-dark">Inicio público</p>
+              <h3>Agenda de la Comisión</h3>
+              <p>Transparencia sobre temas aprobados para difusión.</p>
+            </div>
+            <div class="dashboard-stamp"><img src="assets/logo_una.jpg" alt=""><span>FIUNA<br><small>UNA</small></span></div>
+          </div>
+          <div class="demo-stats">
+            <div class="stat-card"><span>Integrantes</span><strong>13</strong><small>Composición de la Comisión</small></div>
+            <div class="stat-card"><span>En seguimiento</span><strong>02</strong><small>Ejemplos de agenda</small></div>
+            <div class="stat-card"><span>Última actualización</span><strong class="stat-date">—</strong><small>Sin datos oficiales cargados</small></div>
+          </div>
+          <div class="demo-columns">
+            <section class="demo-card">
+              <div class="card-heading">
+                <div><p class="eyebrow eyebrow-dark">Muestra</p><h4>Temas pendientes</h4></div>
+                <span class="small-counter">02 ejemplos</span>
+              </div>
+              <div class="sample-list" id="sample-cases"></div>
+              <p class="sample-disclaimer">Títulos ficticios para ilustrar la interfaz.</p>
+            </section>
+            <section class="demo-card transparency-card">
+              <div class="card-heading">
+                <div><p class="eyebrow eyebrow-dark">Transparencia</p><h4>Aportes recientes</h4></div>
+                <span class="anonymous-icon" aria-hidden="true">◎</span>
+              </div>
+              <blockquote>“La revisión coordinada de los criterios puede ayudar a dar claridad a los próximos pasos.”</blockquote>
+              <div class="quote-attribution"><span>Miembro Docente A</span><span>Ejemplo anonimizado</span></div>
+              <div class="quote-divider"></div>
+              <p class="sample-disclaimer">Aporte demostrativo; no corresponde a una intervención real.</p>
+            </section>
+          </div>
+          <div class="public-note"><span aria-hidden="true">ⓘ</span> En producción, solo aparecerían temas y argumentos aprobados para publicación.</div>
+        </section>
+
+        <section class="demo-view internal-view" id="internal-view" role="tabpanel" aria-labelledby="internal-tab" hidden>
+          <div class="internal-heading">
+            <div><p class="eyebrow eyebrow-dark">Área de la Comisión · demostración</p><h3>Panel de seguimiento</h3></div>
+            <span class="role-preview">Presidencia <span>vista ilustrativa</span></span>
+          </div>
+          <div class="internal-layout">
+            <div class="demo-card internal-case">
+              <div class="card-heading">
+                <div><p class="eyebrow eyebrow-dark">Expediente de muestra</p><h4>EXP-DEMO-001</h4></div>
+                <span class="priority-pill priority-amber">Prioridad media</span>
+              </div>
+              <h5>Revisión de lineamientos académicos</h5>
+              <p>Ejemplo de cómo podría presentarse la descripción y el estado de un tema de agenda.</p>
+              <div class="case-footer"><span>Estado <strong>En seguimiento</strong></span><span>Archivos <strong>Restringidos</strong></span></div>
+              <div class="mock-comment">
+                <span class="comment-avatar">M</span>
+                <span><strong>Miembro de la Comisión</strong><small>Comentario de ejemplo, no real.</small></span>
+              </div>
+              <div class="mock-input">Comentario o sugerencia… <span>↗</span></div>
+            </div>
+            <aside class="demo-card internal-side">
+              <p class="eyebrow eyebrow-dark">Flujo de trabajo</p>
+              <h4>Del tema al seguimiento</h4>
+              <ol class="workflow-list">
+                <li><span>01</span><div><strong>Registrar</strong><small>Crear expediente y prioridad</small></div></li>
+                <li><span>02</span><div><strong>Deliberar</strong><small>Reunir comentarios y argumentos</small></div></li>
+                <li><span>03</span><div><strong>Publicar</strong><small>Compartir solo lo aprobado</small></div></li>
+              </ol>
+              <p class="private-note"><span aria-hidden="true">▣</span> Archivos y datos internos requieren una cuenta autorizada en la versión real.</p>
+            </aside>
+          </div>
+        </section>
+      </div>
+      <p class="demo-caption"><span class="caption-dot"></span> Prototipo de interfaz · sin autenticación, almacenamiento ni datos reales</p>
+    </section>
+
+    <section class="members-section" id="integracion">
+      <div class="section-intro members-intro">
+        <div>
+          <p class="eyebrow eyebrow-dark">Integración</p>
+          <h2>Una Comisión,<br>distintas perspectivas.</h2>
+        </div>
+        <p>La vista pública identifica la conformación de la Comisión. Los nombres se muestran según la nómina proporcionada para la Resolución CD N° 1637/2026/016.</p>
+      </div>
+      <div class="member-grid" id="member-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="how-section" id="funcionamiento">
+      <div class="how-heading">
+        <p class="eyebrow">Una experiencia simple</p>
+        <h2>Información ordenada.<br><em>Mejor seguimiento.</em></h2>
+      </div>
+      <div class="how-steps">
+        <article><span>01</span><h3>Consultar</h3><p>La comunidad ve la información que se aprobó para difusión.</p></article>
+        <article><span>02</span><h3>Deliberar</h3><p>Las personas autorizadas revisan expedientes y registran sus argumentos.</p></article>
+        <article><span>03</span><h3>Dar seguimiento</h3><p>La Comisión mantiene el contexto de cada tema y sus documentos internos.</p></article>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div>
+        <p class="eyebrow">Prototipo de portal</p>
+        <h2>Una base para construir<br>la experiencia de la Comisión.</h2>
+      </div>
+      <a class="button button-light" href="#portal">Volver a la vista previa <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="assets/logo_una.jpg" alt=""><span><strong>FIUNA · UNA</strong><small>Comisión Asesora de Asuntos Académicos</small></span></div>
+    <span>Prototipo estático · contenido ilustrativo identificado</span>
+  </footer>
+</body>
+</html>
